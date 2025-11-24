@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS contactsDB;
+USE contactsDB;
+
+CREATE TABLE IF NOT EXISTS contacts (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    prenom VARCHAR(50),
+    nom VARCHAR(50),
+    email VARCHAR(100)
+);
